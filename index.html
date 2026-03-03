@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Le Monde des Capybaras 🐹</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🐹 Le Monde des Capybaras🐹</h1>
+        <p>Les rois du chill animal</p>
+        <button onclick="toggleDarkMode()">🌙 Mode sombre</button>
+    </header>
+
+    <nav>
+        <a href="#definition">Définition</a>
+        <a href="#carte">Carte d'identité</a>
+        <a href="#habitat">Habitat</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#fun">Fun Facts</a>
+    </nav>
+
+    <section id="definition" class="fade">
+        <h2>Qu'est-ce qu'un capybara ?</h2>
+        <p>
+            Le capybara est le plus grand rongeur du monde.
+            Il appartient à la famille des Caviidés et vit principalement en Amérique du Sud.
+            Son nom scientifique est Hydrochoerus hydrochaeris.
+        </p>
+        <p>
+            C'est un animal semi-aquatique, très sociable,
+            connu pour son calme légendaire et sa capacité à cohabiter avec presque toutes les espèces.
+        </p>
+    </section>
+
+    <section id="carte" class="card fade">
+        <h2>📋 Carte d'identité</h2>
+        <ul>
+            <li><strong>Taille :</strong> 1 à 1,30 m</li>
+            <li><strong>Poids :</strong> 35 à 65 kg</li>
+            <li><strong>Espérance de vie :</strong> 8 à 10 ans</li>
+            <li><strong>Régime :</strong> Herbivore</li>
+            <li><strong>Vitesse max :</strong> 35 km/h</li>
+        </ul>
+    </section>
+
+    <section id="habitat" class="fade">
+        <h2>🌎 Habitat</h2>
+        <p>
+            On trouve les capybaras au Brésil, en Argentine, en Colombie,
+            au Venezuela et dans d'autres pays d'Amérique du Sud.
+        </p>
+        <p>
+            Ils vivent près des rivières, marécages et lacs,
+            car l'eau est essentielle pour leur survie.
+        </p>
+    </section>
+
+    <section id="galerie" class="gallery fade">
+        <h2>📸 Galerie</h2>
+        <div class="images">
+            <img src="images/capy1.jpg" alt="Capybara">
+            <img src="images/capy2.jpg" alt="Capybara">
+        </div>
+    </section>
+
+    <section id="fun" class="fun fade">
+        <h2>🎉 Fun Facts</h2>
+        <button onclick="showFact()">Clique ici</button>
+        <p id="fact"></p>
+    </section>
+
+    <footer>
+        <p>Site créé par Alexandre 🐹🔥</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
